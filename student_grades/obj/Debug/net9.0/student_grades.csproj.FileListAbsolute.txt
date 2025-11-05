@@ -1,0 +1,15 @@
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\bin\Debug\net9.0\student_grades.exe
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\bin\Debug\net9.0\student_grades.deps.json
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\bin\Debug\net9.0\student_grades.runtimeconfig.json
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\bin\Debug\net9.0\student_grades.dll
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\bin\Debug\net9.0\student_grades.pdb
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.AssemblyInfoInputs.cache
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.AssemblyInfo.cs
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.csproj.CoreCompileInputs.cache
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.sourcelink.json
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.dll
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\refint\student_grades.dll
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.pdb
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\student_grades.genruntimeconfig.cache
+C:\Users\jessi\Projects\week-two-guided-exercise\student_grades\obj\Debug\net9.0\ref\student_grades.dll
